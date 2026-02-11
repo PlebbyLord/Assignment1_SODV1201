@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mark to Grade</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Mark to Grade Converter</h1>
+  <nav>
+    <a href="index.html">Profile</a>
+    <a href="grade.html">Mark to Grade</a>
+    <a href="staff.html">Staff</a>
+    <a href="temperature.html">Temperature</a>
+  </nav>
+</header>
+
+<main>
+  <label>Enter Mark (0–100):</label>
+  <input type="text" id="mark-input-box">
+  <button onclick="markToGrade()">Convert</button>
+
+  <p id="validation-message"></p>
+  <p id="grade-result"></p>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Billy Joel Sangalang</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Temperature Converter</h1>
+  <nav>
+    <a href="index.html">Profile</a>
+    <a href="grade.html">Mark to Grade</a>
+    <a href="staff.html">Staff</a>
+    <a href="temperature.html">Temperature</a>
+  </nav>
+</header>
+
+<main>
+  <select id="temp-type" onchange="convertTemperature()">
+    <option value="c">Celsius</option>
+    <option value="f">Fahrenheit</option>
+    <option value="k">Kelvin</option>
+  </select>
+
+  <input type="number" id="temp-input" oninput="convertTemperature()">
+
+  <p id="temp-output"></p>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Billy Joel Sangalang</p>
+</footer>
+
+</body>
+</html>
